@@ -2,7 +2,7 @@
 
 **`Desenvolvedor FullStack`**
 
-Me chamo Pedro Henrique Sá Pinheiro, tenho 20 anos e sou natural de Guarulhos, São Paulo. Concluí minha graduação em Análise e Desenvolvimento de Sistemas em 2025 pelo Centro Universitário Eniac, onde adquiri uma base sólida em desenvolvimento de software, lógica de programação e soluções tecnológicas voltadas para sistemas computacionais. Durante a graduação, tive contato com projetos acadêmicos que contribuíram para o aprimoramento das minhas habilidades técnicas e para o desenvolvimento do meu pensamento analítico.
+Me chamo Pedro Henrique Sá Pinheiro, tenho 21 anos e sou natural de Guarulhos, São Paulo. Concluí minha graduação em Análise e Desenvolvimento de Sistemas em 2025 pelo Centro Universitário Eniac, onde adquiri uma base sólida em desenvolvimento de software, lógica de programação e soluções tecnológicas voltadas para sistemas computacionais. Durante a graduação, tive contato com projetos acadêmicos que contribuíram para o aprimoramento das minhas habilidades técnicas e para o desenvolvimento do meu pensamento analítico.
 
 
 ---
