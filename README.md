@@ -1,9 +1,21 @@
 # 👨🏽‍💻 Pedro Henrique Sá Pinheiro 
 
-**`Desenvolvedor FullStack`**
+**`Desenvolvedor Full Stack`**
 
-Me chamo Pedro Henrique Sá Pinheiro, tenho 21 anos e sou natural de Guarulhos, São Paulo. Concluí minha graduação em Análise e Desenvolvimento de Sistemas em 2025 pelo Centro Universitário Eniac, onde adquiri uma base sólida em desenvolvimento de software, lógica de programação e soluções tecnológicas voltadas para sistemas computacionais. Durante a graduação, tive contato com projetos acadêmicos que contribuíram para o aprimoramento das minhas habilidades técnicas e para o desenvolvimento do meu pensamento analítico.
+Me chamo Pedro Henrique Sá Pinheiro, tenho 21 anos e sou natural de Guarulhos, São Paulo. Sou graduado em Análise e Desenvolvimento de Sistemas pelo Centro Universitário Eniac (2025), instituição onde também dei início à minha trajetória profissional atuando como Estagiário em Desenvolvimento Front-end. Atualmente, atuo como Desenvolvedor Full Stack na HowHow, construindo soluções completas de ponta a ponta e atuando em frentes de desenvolvimento web, qualidade de software (QA), banco de dados e infraestrutura de servidores.
 
+---
+
+### 💼 Experiência Profissional
+
+* **Desenvolvedor Full Stack** | *HowHow* *(Agosto de 2026 – Atual)*
+  * Desenvolvimento e manutenção de aplicações web de ponta a ponta (front-end e back-end), incluindo integração de APIs e gerenciamento de bancos de dados.
+  * Realização de testes e garantia de qualidade (QA) em ferramentas e plataformas internas e externas.
+  * Configuração, deploy e manutenção de servidores e ambientes de hospedagem.
+
+* **Estagiário em Desenvolvimento Front-end** | *Centro Universitário Eniac* *(Março de 2025 – Julho de 2025)*
+  * Desenvolvimento de interfaces web modernas, responsivas e focadas na experiência do usuário.
+  * Colaboração com a equipe de tecnologia na manutenção de sistemas internos e implementação de novas funcionalidades.
 
 ---
 
@@ -84,8 +96,3 @@ Me chamo Pedro Henrique Sá Pinheiro, tenho 21 anos e sou natural de Guarulhos, 
 
 <br/>
 <br/>
-
-
-
-     
-
